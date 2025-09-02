@@ -1,0 +1,139 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 1440px;
+    height: 4134px;
+    padding: 46px;
+}
+.ly{
+    display: flex;
+    gap: 40px;
+    justify-content: end;
+    width: 1179px;
+    height: 41px;
+}
+.jh{
+    width: 1180px;
+    height: 466px;
+    display: flex;
+    gap: 131px;
+    align-items: center;
+    margin: 91px;
+}
+.yx{
+    width: 440px;
+    height: 300px;
+    display: flex;
+    flex-wrap: wrap;
+    margin: 70px
+}
+button{
+    width: 197.7528076171875px;
+    height: 49.124332427978516px;
+    border-radius: 55px;
+    font-size: 20px;
+}
+button:hover{
+    background-color: blue;
+    color: white;
+}
+p{
+    font-family: Mulish;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    opacity: 70%;
+}
+.home{
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color:#1F1534;
+    opacity: 100%;
+}
+h3{
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 56px;
+    letter-spacing: 0%;
+    color:#1F1534;
+}
+.mn{
+    width: 1180px;
+    height: 1105.7435302734375px;
+    text-align: center;
+}
+.nk{
+    width: 1380px;
+    height: 801px;
+    gap: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 36px 0px;
+    display: flex;
+    justify-content: center;
+}
+.gh{
+    width: 380px;
+    height: 380px;
+    background: #E7E7E7;
+    display: flex;
+    border-radius: 20px;
+    flex-wrap: wrap ;
+    padding: 60px 170px 28px 31px;
+    justify-content: center;
+}
+.gh:hover{
+    background: #5A98F2;
+    color: white;
+}
+h4{
+    font-family: Mulish;
+    font-weight: 700px;
+    font-size: 20px;
+    line-height: 56px;
+    letter-spacing: 0%;
+}
+.hu{
+    width: 1180px;
+    height: 469.14776611328125px;
+    display: flex;
+    gap: 131px;
+    align-items: center;
+    margin: 91px;
+}
+h1{
+    text-align: center;
+}
+.img2{
+    width: 1180px;
+    height: 516px;
+    gap: 20px;
+    display: flex;
+    justify-content: center;
+}
+.jk{
+    width: 380px;
+    height: 516px;
+    display: block;
+}
+.text-p{
+    font-family: Mulish;
+    font-weight: 300px;
+    font-size: 16px;
+    line-height: 28px;
+    letter-spacing: 0%;
+}
+.fotter{
+    width: 1600px;
+    height: 432px;
+    background: linear-gradient(183.41deg, #67C3F3 -8.57%, #5A98F2 82.96%);
+}
+
